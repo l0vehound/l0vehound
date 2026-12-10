@@ -8,7 +8,7 @@
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=uoyj43zvscuragygztsmpkxa3&cover_image=true&theme=natemoo-re&show_offline=true&background_color=121212&interchange=false&profanity=false&hide_remaster=false&bar_color=8080ff&bar_color_cover=false"></h3>
 
-<p align="center">19 it/he queer boything :-) typically offtab . regardless, feel free to interact with me ! whisper to grab my attention; i love making friends . i block/hide freely btw .</p>
+<p align="center">20 it/he queer boything :-) typically offtab . regardless, feel free to interact with me ! whisper to grab my attention; i love making friends . i block/hide freely btw .</p>
 <p align="center">DNI PROFIC / PROSHIP . HIDE ME OR I WILL HIDE YOU . TALK TO ME AND I'LL EXPLODE YOU WITH MY MIND !!</p>
 <p align="center">fair warning i guess .. since i .. need to plaster it on my forehead or something ? RPF RPF RPF RPF RPF RPF IF YOU DO NOT LIKE RPF JUST DON'T INTERACT . RPF RPF RPF RPF RPF RPF RPF RPF RPF</p>
 <p align="center">i'd prefer not to be friends with minors ... we can have conversation but i will NOT be your friend . do not friend me if you are a minor, i'm pushing 20 we have no reason to be friends . thanks !</p>
